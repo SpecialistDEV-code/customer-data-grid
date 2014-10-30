@@ -11,3 +11,7 @@ html/*
 
 # Compiled Documentation
 site/
+
+env/
+venv/
+.idea/
